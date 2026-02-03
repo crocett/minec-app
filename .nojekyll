@@ -1,0 +1,5 @@
+# В корне проекта (рядом с package.json)
+echo "" > .nojekyll
+git add .nojekyll
+git commit -m "Add .nojekyll"
+git push origin main
